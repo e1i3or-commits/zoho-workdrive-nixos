@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Zoho WorkDrive
+Comment=Zoho WorkDrive TrueSync
+Exec=$HOME/.local/bin/zoho-workdrive
+Icon=$HOME/.zohoworkdrivets/bin/images/app_icon.png
+Terminal=false
+Type=Application
+Categories=Network;FileTransfer;
+Keywords=zoho;workdrive;sync;cloud;
+StartupWMClass=zohoworkdrivets
